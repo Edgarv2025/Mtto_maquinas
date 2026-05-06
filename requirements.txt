@@ -1,0 +1,4 @@
+PyQt5>=5.15.0
+SQLAlchemy>=2.0.0
+pyqtdarktheme>=2.1.0
+bcrypt>=4.0.0
